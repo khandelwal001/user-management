@@ -1,0 +1,39 @@
+  <!DOCTYPE html> 
+<html>
+<head>
+    <title>User Management App</title>
+    <link rel="stylesheet" href="style.css u">
+</head>
+<body>
+
+<h2>User Management System</h2>
+
+<form action="/add" method="post">
+    <input type="text" name="name" placeh older="Enter Name" required>
+    <input type="email" name="email" placeholder="Enter Email" required>
+    <input type="text" name="phone" placeholder="Enter Phone" required>
+    <button type="submit">Add User</button>
+    
+
+
+</form>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+    </tr>
+    {% for user in users %}
+    <tr>
+        <td>{{ user[0] }}</td>
+        <td>{{ user[1] }}</td>
+        <td>{{ user[2] }}</td>
+        <td>{{ user[3] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
